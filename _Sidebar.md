@@ -1,0 +1,3 @@
+- Thoughts and crosses
+- The Word Game
+  - Word Status 
