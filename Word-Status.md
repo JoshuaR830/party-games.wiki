@@ -1,5 +1,5 @@
 There are multiple statuses a word can have:
-- Permanent
+- [Permanent](/#Permanent)
 - Temporary
 - Suffix
 - DoesNotExist
