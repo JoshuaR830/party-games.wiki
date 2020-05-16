@@ -1,3 +1,3 @@
 - Thoughts and crosses
 - The Word Game
-  - Word Status 
+  - [Word Status](https://github.com/JoshuaR830/party-games/wiki/Word-Status) 
