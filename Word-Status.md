@@ -1,8 +1,8 @@
 There are multiple statuses a word can have:
-- [Permanent](/#Permanent)
-- Temporary
-- Suffix
-- DoesNotExist
+- [Permanent](https://github.com/JoshuaR830/party-games/wiki/Word-Status#permanent)
+- [Temporary](https://github.com/JoshuaR830/party-games/wiki/Word-Status#temporary)
+- [Suffix](https://github.com/JoshuaR830/party-games/wiki/Word-Status#suffix)
+- [DoesNotExist](https://github.com/JoshuaR830/party-games/wiki/Word-Status#doesnotexist)
 
 ***
 
